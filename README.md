@@ -45,7 +45,7 @@ and Jun-Yeong Moon, Keon-Hee Park, Jung Uk Kim, and Gyeong-Moon Park for their
 ## Contact
 
 For questions about the benchmark or code, contact
-[Nicolas Michel](mailto:nicolasmichel1203@gmail.com) ([website](https://nicolas1203.github.io/)).
+[Nicolas Michel](mailto:n-michel@mercari.com) ([website](https://nicolas1203.github.io/)).
 
 ## License
 
