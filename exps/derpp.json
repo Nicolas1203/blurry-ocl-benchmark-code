@@ -1,0 +1,36 @@
+{
+    "prefix": "reproduce",
+    "dataset": "imageneta",
+    "memory_size": 1000,
+    "shuffle": true,
+    "init_cls": 5,
+    "increment": 5,
+    "model_name": "derpp",
+    "backbone_type": "vit_base_patch16_224",
+    "device": ["0"],
+    "seed": [0],
+    "optimizer": "adam",
+
+    "init_epoch": 1,
+    "init_lr": 5e-5,
+    "weight_decay": 0.0005,
+    "epochs": 1,
+    "batch_size": 10,
+    "memory_batch_size": 64,
+    "freeze": false,
+    "tuned_epoch": 1,
+
+    "scenario": "incremental",
+    "m": 20,
+    "n": 20,
+    "p_replay": 0.2,
+    "sigma": 5,
+    "sigma_min": "0.01",
+    "sigma_max": "10",
+
+    "der_alpha": 0.5,
+    "der_beta": 0.9,
+    "derpp_objective_version": "stream_ce_raw_logit_mse_replay_ce_v1",
+
+    "top_k": 1
+}

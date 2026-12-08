@@ -1,0 +1,31 @@
+{
+  "dataset_directory_name": "imagenet-r",
+  "dataset_id": "imagenetr",
+  "expected_classes": 200,
+  "file_count": 30000,
+  "format_version": 2,
+  "hash_algorithm": "sha256",
+  "included_prefixes": [
+    "test",
+    "train"
+  ],
+  "manifest_definition": "sha256(canonical_json(files))",
+  "manifest_kind": "compact-reference",
+  "manifest_sha256": "b30b272e264c050399a4779624086c489470f317cf0a2bb178a06a74625f5d77",
+  "reference_note": "Current prepared experiment tree fingerprinted read-only on 2026-08-27; its metadata cites DualPrompt's 80/20 split code, whose original RNG state was not recorded.",
+  "splits": {
+    "test": {
+      "class_count": 200,
+      "file_count": 6000
+    },
+    "train": {
+      "class_count": 200,
+      "file_count": 24000
+    }
+  },
+  "total_bytes": 2167990742,
+  "validated_splits": [
+    "train",
+    "test"
+  ]
+}

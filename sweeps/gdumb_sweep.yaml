@@ -1,0 +1,20 @@
+program: main.py
+project: blurry-ocl
+command:
+  - ${env}
+  - python
+  - ${program}
+  - --config
+  - exps/gdumb.json
+  - --sweep
+method: grid
+metric:
+  name: weighted_anytime_accuracy
+  goal: maximize
+parameters:
+  scenario:
+    values: [incremental, si-blurry]
+  dataset:
+    value: imageneta
+  memory_tuned_epochs:
+    values: [1, 5, 10]

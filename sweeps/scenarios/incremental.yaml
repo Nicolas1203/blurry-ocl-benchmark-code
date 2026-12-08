@@ -1,0 +1,30 @@
+program: main.py
+method: grid
+project: blurry-ocl
+metric:
+  name: average_accuracy
+  goal: maximize
+parameters:
+  dataset:
+    values: [cifar10, cifar100, cub, imagenetr, imageneta, vtab]
+  memory_size:
+    values: [100, 1000]
+  model_name:
+    values: [er, derpp, gdumb, rainbow]
+  backbone_type:
+    values: [vit_base_patch16_224]
+  seed:
+    values: [[0]]
+  scenario:
+    values: [incremental]
+  increment:
+    values: [5, 10]
+  init_cls:
+    values: [5]
+command:
+- ${env}
+- ${interpreter}
+- ${program}
+- --sweep
+- --config
+- ./exps/er.json

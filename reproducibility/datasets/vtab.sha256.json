@@ -1,0 +1,31 @@
+{
+  "dataset_directory_name": "vtab",
+  "dataset_id": "vtab",
+  "expected_classes": 50,
+  "file_count": 10415,
+  "format_version": 2,
+  "hash_algorithm": "sha256",
+  "included_prefixes": [
+    "test",
+    "train"
+  ],
+  "manifest_definition": "sha256(canonical_json(files))",
+  "manifest_kind": "compact-reference",
+  "manifest_sha256": "2f81ec4d066516ba261099bb554831d523ffe2d9c442bfc16dd021f366d7f136",
+  "reference_note": "Current prepared experiment tree fingerprinted read-only on 2026-08-27 and byte-for-byte matched to the recovered local candidate tree; the source-class selection recipe remains to be recovered.",
+  "splits": {
+    "test": {
+      "class_count": 50,
+      "file_count": 8619
+    },
+    "train": {
+      "class_count": 50,
+      "file_count": 1796
+    }
+  },
+  "total_bytes": 127188724,
+  "validated_splits": [
+    "train",
+    "test"
+  ]
+}

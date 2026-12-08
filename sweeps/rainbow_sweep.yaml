@@ -1,0 +1,28 @@
+program: main.py
+project: blurry-ocl
+command:
+  - ${env}
+  - python
+  - ${program}
+  - --config
+  - exps/rainbow.json
+  - --sweep
+method: grid
+metric:
+  name: weighted_anytime_accuracy
+  goal: maximize
+parameters:
+  scenario:
+    values: [incremental, si-blurry]
+  dataset:
+    value: imageneta
+  m:
+    values:  [50]
+  n:
+    values: [50]
+  p_replay:
+    values: [0.2]
+  sigma:
+    values: [0.5]
+  top_k:
+    values: [1]

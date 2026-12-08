@@ -1,0 +1,24 @@
+program: main.py
+project: blurry-ocl
+command:
+  - ${env}
+  - python
+  - ${program}
+  - --config
+  - exps/mkd.json
+  - --sweep
+method: grid
+metric:
+  name: weighted_anytime_accuracy
+  goal: maximize
+parameters:
+  scenario:
+    values: [incremental, si-blurry]
+  dataset:
+    value: imageneta
+  mkd_alpha:
+    values: [0.001, 0.01, 0.1]
+  kd_lambda:
+    values: [0.1, 1, 10]
+  ema_correction_step:
+    values: [1, 5, 10]

@@ -1,0 +1,31 @@
+{
+  "dataset_directory_name": "imagenet-a",
+  "dataset_id": "imageneta",
+  "expected_classes": 200,
+  "file_count": 7500,
+  "format_version": 2,
+  "hash_algorithm": "sha256",
+  "included_prefixes": [
+    "test",
+    "train"
+  ],
+  "manifest_definition": "sha256(canonical_json(files))",
+  "manifest_kind": "compact-reference",
+  "manifest_sha256": "d61396cf8e67c2cdd239dbf275a4ff18481cf6495b356b13a137cf8c2c6fc5b3",
+  "reference_note": "Current prepared experiment tree fingerprinted read-only on 2026-08-27; historical split-generation seed and command remain to be recovered.",
+  "splits": {
+    "test": {
+      "class_count": 200,
+      "file_count": 1519
+    },
+    "train": {
+      "class_count": 200,
+      "file_count": 5981
+    }
+  },
+  "total_bytes": 681684247,
+  "validated_splits": [
+    "train",
+    "test"
+  ]
+}

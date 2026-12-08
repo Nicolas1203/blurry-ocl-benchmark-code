@@ -1,0 +1,20 @@
+{
+  "dataset_directory_name": "cifar-100-python",
+  "dataset_id": "cifar100",
+  "expected_classes": null,
+  "file_count": 3,
+  "format_version": 2,
+  "hash_algorithm": "sha256",
+  "included_prefixes": [
+    "meta",
+    "test",
+    "train"
+  ],
+  "manifest_definition": "sha256(canonical_json(files))",
+  "manifest_kind": "compact-reference",
+  "manifest_sha256": "6cb5b25b3c0211e922d7e0a5dc7dc103294eb0e51b335a4583be7bdfcd3ceee9",
+  "reference_note": "Standard TorchVision CIFAR-100 extracted files, independently matched to the current prepared experiment tree.",
+  "splits": {},
+  "total_bytes": 186301098,
+  "validated_splits": []
+}

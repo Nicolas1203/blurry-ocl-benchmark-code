@@ -1,0 +1,31 @@
+{
+  "dataset_directory_name": "cub",
+  "dataset_id": "cub",
+  "expected_classes": 200,
+  "file_count": 11788,
+  "format_version": 2,
+  "hash_algorithm": "sha256",
+  "included_prefixes": [
+    "test",
+    "train"
+  ],
+  "manifest_definition": "sha256(canonical_json(files))",
+  "manifest_kind": "compact-reference",
+  "manifest_sha256": "f509e78307c82e7d6e1eff649e5eac1d338b96554dae670c82273f5f14c29e1e",
+  "reference_note": "Current prepared experiment tree fingerprinted read-only on 2026-08-27 and byte-for-byte matched to the recovered local candidate tree; the original 80/20 assignment procedure remains to be recovered.",
+  "splits": {
+    "test": {
+      "class_count": 200,
+      "file_count": 2358
+    },
+    "train": {
+      "class_count": 200,
+      "file_count": 9430
+    }
+  },
+  "total_bytes": 1150650529,
+  "validated_splits": [
+    "train",
+    "test"
+  ]
+}

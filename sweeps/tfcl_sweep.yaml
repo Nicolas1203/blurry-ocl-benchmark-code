@@ -1,0 +1,28 @@
+program: main.py
+project: blurry-ocl
+command:
+  - ${env}
+  - python
+  - ${program}
+  - --config
+  - exps/tfcl.json
+  - --sweep
+method: grid
+metric:
+  name: weighted_anytime_accuracy
+  goal: maximize
+parameters:
+  scenario:
+    values: [incremental, si-blurry]
+  dataset:
+    value: imageneta
+  recent_buffer_size:
+    values: [50, 200]
+  hard_buffer_size:
+    values: [1000]
+  loss_window_length:
+    values: [5, 10]
+  MAS_weight:
+    values: [0.1, 0.5, 1]
+  gradient_steps:
+    values: [1, 5, 10]

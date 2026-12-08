@@ -1,0 +1,26 @@
+program: main.py
+project: blurry-ocl
+command:
+  - ${env}
+  - python
+  - ${program}
+  - --config
+  - exps/pdfk.json
+  - --sweep
+method: grid
+metric:
+  name: weighted_anytime_accuracy
+  goal: maximize
+parameters:
+  scenario:
+    values: [incremental, si-blurry]
+  dataset:
+    value: imageneta
+  memory_size:
+    values: [1000]
+  pdfk_lambda_c:
+    values: [0.1, 1.0]
+  pdfk_lambda_p:
+    values: [0.01, 0.1]
+  pdfk_perturb_radius:
+    values: [0.0001, 0.001]
